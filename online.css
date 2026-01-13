@@ -1,0 +1,525 @@
+@import url("https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inria Sans";
+}
+.header01 {
+  display: flex;
+  justify-content: space-between;
+  background-color: #ffcccc;
+  color: #710125;
+  font-weight: bold;
+  box-shadow: 4px 4px 4px gray;
+  margin-bottom: 30px;
+}
+.nav01 .ul01 li {
+  list-style: none;
+  display: inline-flex;
+  margin: 30px 0px;
+  padding: 20px;
+}
+.nav01 .ul01 li a {
+  text-decoration: none;
+  color: #710125;
+}
+.search-wrapper {
+  position: relative;
+  width: 150px;
+  margin: 30px 0;
+}
+
+input[type="search"] {
+  width: 100%;
+  height: 25px;
+  border-radius: 10px;
+  padding-left: 30px;
+}
+
+.fa-search {
+  position: absolute;
+  top: 13px;
+  left: 125px;
+  transform: translateY(-50%);
+}
+.log {
+  background-color: white;
+  width: 100px;
+  height: 25px;
+  border-radius: 10px;
+  margin: 30px 10px;
+  border-radius: 1px solid #710125;
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropbtn {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  display: block;
+  text-align: center;
+  border-radius: 5px 5px 0 0;
+  width: 200px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffeaea;
+  min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(0, 0, 0, 0.2);
+  z-index: 1;
+  top: 90px;
+  border: 1px solid #f7d1d1;
+  border-top: none;
+}
+
+.dropdown-content a {
+  color: #710125;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #f7d1d1;
+}
+.show {
+  display: block;
+}
+/* seacrh-icons */
+
+.cakes {
+  background-color: #f8ebeb;
+  width: 200px;
+  text-align: center;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  display: none; /* Initially hide the cakes box */
+  border: 1px solid #ccc;
+  padding: 5px;
+}
+.cakes.is-visible {
+  display: grid; /* Class to make the cakes box visible */
+}
+.items {
+  background-color: white;
+  width: 90px;
+  border-radius: 7px;
+  margin: 5px auto; /* Centered items within their grid cell */
+  padding: 2px 0;
+}
+/* login */
+/* The Popup Overlay (initially hidden) */
+.popup-overlay {
+  display: none; /* This is the key property toggled by JavaScript */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+  justify-content: center;
+  align-items: center;
+}
+
+.popup-content {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  width: 350px;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input[type="email"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+a {
+  display: block;
+  margin-bottom: 15px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.get-otp-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #f79f8d; /* A color similar to the image */
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.terms-text {
+  font-size: 12px;
+  color: #666;
+  margin-top: 15px;
+}
+
+.form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 8px;
+}
+
+.order-title {
+  text-align: center;
+  color: #e95454;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.notes-section {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.note-text {
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.red-text {
+  color: #e95454; /* The red color in the image */
+  font-weight: bold;
+}
+
+.form-layout {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap; /* Allows sections to stack on small screens */
+}
+
+.form-inputs {
+  flex: 2 1 400px; /* Takes up more space on the right */
+}
+
+/* Delivery / Pick Up Toggles */
+.toggle-group {
+  display: flex;
+  justify-content: flex-end; /* Align to the right side of the form */
+  margin-bottom: 20px;
+}
+
+.toggle-btn {
+  padding: 8px 25px;
+  border: 1px solid #e95454;
+  cursor: pointer;
+  text-align: center;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.delivery-btn {
+  border-top-left-radius: 5px;
+  border-bottom-left-radius: 5px;
+  border-right: none;
+  background-color: #ffe6e6; /* Light pink background */
+  color: #e95454;
+}
+
+.pickup-btn {
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background-color: #fff;
+  color: #e95454;
+}
+
+/* Hide the actual radio inputs */
+input[type="radio"] {
+  display: none;
+}
+
+/* Style when a radio button is checked (toggles color) */
+input#delivery:checked + .delivery-btn,
+input#pickup:checked + .pickup-btn {
+  background-color: #ffe6e6;
+}
+
+/* Input Fields Layout */
+.input-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 15px; /* Space between inputs */
+  margin-bottom: 15px;
+}
+
+.input-group,
+.full-width-group {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+input,
+input[type="tel"],
+input[type="email"],
+input[type="number"],
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+  width: 100%;
+}
+
+textarea {
+  resize: vertical; /* Allow vertical resizing for the message box */
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #e95454;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  display: block;
+  margin-left: auto; /* Align button to the right */
+  margin-top: 20px;
+}
+
+.contact-card {
+  max-width: 800px;
+  margin: auto;
+  overflow: hidden; /* Ensures the map image fits within the rounded corners */
+}
+
+.map-container {
+  width: 100%;
+  /* You may need to set a specific height if your image isn't the correct ratio */
+}
+
+.map-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.content-section {
+  padding: 30px 40px;
+}
+
+.company-name {
+  color: #e95454; /* The primary red color used in the image */
+  font-size: 24px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  color: #e95454;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  margin-top: 20px;
+}
+
+.section-text {
+  color: #333;
+  font-size: 20px;
+  margin-top: 0;
+  margin-bottom: 5px;
+}
+
+.email-link {
+  color: #e95454;
+  text-decoration: none;
+  font-weight: bold;
+}
+.popup-overlay1 {
+  /* Change 'none' to 'flex' in JavaScript to display the popup */
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Dimmed background overlay */
+  justify-content: center; /* Centers the content horizontally */
+  align-items: center; /* Centers the content vertically */
+  z-index: 1000; /* Ensures it is on top of other elements */
+}
+
+/* The inner box that holds the message content */
+.popup-content1 {
+  background: #ffe6e6; /* Light pink background color from image */
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.popup-content1 h2 {
+  color: #e95454; /* Red title color */
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.popup-content1 p {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+/* The red 'Close' button style */
+.close-btn1 {
+  background-color: #e95454;
+  color: white;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.close-btn1:hover {
+  background-color: #d44343;
+}
+/* footer */
+
+footer {
+  background-color: #f79f8d; /* Light pink background */
+  color: #710125;
+}
+.wave {
+  --size: 50px;
+  --m: 0.5;
+  --p: calc(var(--m) * var(--size));
+  --R: calc(var(--size) * sqrt(var(--m) * var(--m) + 1));
+
+  mask: radial-gradient(
+        var(--R) at 50% calc(100% - (var(--size) + var(--p))),
+        #000 99%,
+        #0000 101%
+      )
+      calc(50% - 2 * var(--size)) 0 / calc(4 * var(--size)) 100%,
+    radial-gradient(var(--R) at 50% calc(100% + var(--p)), #0000 99%, #000 101%)
+      50% calc(100% - var(--size)) / calc(4 * var(--size)) 100% repeat-x;
+  background: linear-gradient(90deg, #f8ebeb, #ffcccc);
+  height: 150px;
+}
+
+.quick-links-header {
+  text-align: center;
+  margin-bottom: 50px;
+  position: relative; /* Brings it above the wave pseudo-element */
+  z-index: 2;
+}
+
+.quick-links-header p {
+  font-weight: bold;
+  color: #710125;
+  font-size: 18px;
+  text-decoration: underline;
+}
+
+.footer-content-wrapper {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.footer-section {
+  padding: 20px;
+  border-left: 1px solid #ed1e1e;
+  flex-basis: 20%;
+  min-width: 50px;
+}
+
+.footer-section:first-child {
+  border-left: none;
+}
+
+.logo-section img {
+  max-width: 100%;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+.logo-section h3 {
+  text-align: center;
+  font-size: 16px;
+  color: #710125;
+}
+
+.links-section ul {
+  list-style: none;
+}
+
+.links-section li a {
+  color: #710125;
+  text-decoration: none;
+  line-height: 2;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.contact-item i {
+  color: #710125;
+  font-size: 20px;
+}
+
+.social-icons i {
+  margin-right: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  margin-top: 10px;
+}

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .faq-container {
+        max-width: 600px;
+        margin: 20px auto;
+      }
+
+      details {
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        margin-bottom: 10px;
+        padding: 10px;
+        background-color: antiquewhite;
+      }
+
+      summary {
+        font-weight: bold;
+        cursor: pointer;
+        outline: none;
+        list-style: none;
+        color: black;
+      }
+
+      summary::before {
+        content: "+";
+        margin-right: 10px;
+        font-size: 2em;
+        color: #710125;
+        font-weight: bolder;
+      }
+
+      details[open] summary::before {
+        content: "-";
+      }
+      details[open] summary {
+        color: #710125;
+      }
+      p {
+        padding: 10px 0 0 25px;
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="faq-container">
+      <details>
+        <summary>Who is the owner of The Dessert House?</summary>
+        <p>
+          Iswarya Balamurugan is the Founder and Creative Director of The
+          Dessert House, established in 2024. Today, it is professionally
+          managed in India.
+        </p>
+      </details>
+      <details>
+        <summary>Are the brownies eggless?</summary>
+        <p>
+          Yes, we offer eggless variants for most of our cakes, pastries, and
+          brownies.
+        </p>
+      </details>
+      <details>
+        <summary>How can I order?</summary>
+        <p>You can:</p>
+        <ul>
+          <li>Order directly from our website</li>
+          <b style="color: #007bff">www.thedesserthouse.com</b>
+          and click Order
+          <li>Online Order via Zomato or Swiggy</li>
+          <li>
+            For custom, bulk, or corporate orders, write to us at Click Here or
+            call us at +91 987 654 3210.
+          </li>
+        </ul>
+      </details>
+      <details>
+        <summary>How long do the brownies last?</summary>
+        <p>
+          Our brownies stay fresh for 4 days if stored in a cool, dry place at
+          ambient temperature.
+        </p>
+      </details>
+      <details>
+        <summary>How should I store your products?</summary>
+        <p>
+          a. All products are baked/prepared fresh daily without preservatives.
+          <br />
+          b. Shelf life is mentioned on product descriptions or labels (for
+          packaged goods like breads, cookies, crackers).
+        </p>
+      </details>
+      <details>
+        <summary>Can I microwave or heat the products?</summary>
+        <p>
+          a. Breads: Should not be microwaved. <br />
+          b. Savouries: Can be grilled or oven-heated.<br />
+          c. Cakes and Brownies: Best enjoyed at room temperature.<br />
+          d. If refrigerated, remove 15-20 minutes before eating.<br />
+        </p>
+      </details>
+
+      <details>
+        <summary>
+          Do you offer sugar-free and vegan or gluten-free products?
+        </summary>
+        <p>Not on our regular menu.</p>
+      </details>
+      <details>
+        <summary>
+          Does your website also deliver on Sundays and public holidays?
+        </summary>
+        <p>
+          The Dessert House works on all Sundays and holidays except under
+          uncontrollable situations like bad weather or civil disorder like
+          bandhs.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>

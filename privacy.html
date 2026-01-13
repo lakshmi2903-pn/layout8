@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="privacy.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <header class="header01">
+      <figure class="logo">
+        <img src="img8/Group 8.png" width="100" />
+        <figcaption class="logo-caption">The Desert House</figcaption>
+      </figure>
+      <nav class="nav01">
+        <ul class="ul01">
+          <li><a href="about.html">About Us</a></li>
+          <div class="dropdown">
+            <li>
+              <a
+                href="javascript:void(0);"
+                class="dropbtn"
+                onclick="myFunction()"
+                >Dessert</a
+              >
+            </li>
+            <div class="dropdown-content" id="myDropdown">
+              <a href="all.html">All Desserts</a>
+              <a href="pastry.html">Pastry</a>
+              <a href="brownie.html">Brownie</a>
+              <a href="tart.html">Tart</a>
+              <a href="tea.html">Tea Cake</a>
+              <a href="cup.html">Cup Cake</a>
+              <a href="jar.html">Jar Cake</a>
+              <a href="combo.html">Combos</a>
+            </div>
+          </div>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-wrapper">
+        <input type="search" placeholder="Search..." />
+        <i class="fa fa-search" id="search-icons"></i>
+        <div class="cakes" id="cakes">
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="pastry.html"
+            >Pastries</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="brownie.html"
+            >Brownie</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tart.html"
+            >Tart</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tea.html"
+            >Tea Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="cup.html"
+            >Cup Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="jar.html"
+            >Jar Cake</a
+          >
+        </div>
+      </div>
+
+      <button type="button" class="log" id="loginButton">
+        Log in / Sign Up
+      </button>
+      <!-- The Popup Modal (hidden by default) -->
+      <div id="loginPopup" class="popup-overlay" style="z-index: 1">
+        <div class="popup-content">
+          <!-- Close button -->
+          <span class="close-btn" id="closeButton">&times;</span>
+
+          <h2>Login / Sign Up</h2>
+          <form>
+            <!-- Mobile Input (visible by default) -->
+            <input
+              type="tel"
+              id="mobileInput"
+              placeholder="Enter Mobile Number"
+              required
+            />
+
+            <!-- Email Input (hidden by default) -->
+            <input
+              type="email"
+              id="emailInput"
+              placeholder="Enter Email ID"
+              required
+              style="display: none"
+            />
+
+            <!-- Toggle Link -->
+            <a href="#" id="toggleInputMode">With Email</a>
+
+            <button type="submit" class="get-otp-btn">Get OTP &rarr;</button>
+          </form>
+          <p class="terms-text">
+            By continuing I agree to The Dessert House's Terms and Conditions
+            and Privacy Policy.
+          </p>
+        </div>
+      </div>
+    </header>
+    <!-- Privacy Policy -->
+    <main>
+      <h1 class="heading" style="color: #710125; margin: 40px auto">
+        Privacy Policy-The Dessert House
+      </h1>
+      <b class="b1"
+        >Note: This Privacy Policy may change at any time without prior noice.
+        Please review it periodically
+      </b>
+      <section>
+        <b
+          >By visting our using Website, you agree to the practice described
+          below. If you do not agree, please do not use our Website. This
+          Privacy Policy is part of and subject to our Terms of use
+        </b>
+        <h3 class="title">Information We collect</h3>
+        <p class="para">
+          When you order, register, or interact with our Website/App, we may
+          collect:
+        </p>
+        <ul class="ul2">
+          <li class="li2">Name, Email address, Phone number</li>
+          <li class="li2">Receiver's name and Delivery address</li>
+          <li class="li2">Billing address and Payment details</li>
+          <li class="li2">Other details to help serve you better</li>
+        </ul>
+        <h3 class="title">How We Use Your Information</h3>
+        <p class="para">We use the collected information to:</p>
+        <ul class="ul2">
+          <li class="li2">Personalize your shopping experience</li>
+          <li class="li2">Improve our website and services</li>
+          <li class="li2">Process orders and payments</li>
+          <li class="li2">Respond to customer service requests</li>
+          <li class="li2">Run promotions, contests, or surveys</li>
+          <li class="li2">Request ratings & reviews of products/services</li>
+          <li class="li2">
+            Send transactional & promotional messages via Email, SMS, WhatsApp,
+            or Calls
+          </li>
+          <li class="li2">Follow up after inquiries (chat, email, phone)</li>
+        </ul>
+        <h3 class="title">How We Protect Your Information</h3>
+        <p class="para">
+          When you order, register, or interact with our Website/App, we may
+          collect:
+        </p>
+        <ul class="ul2">
+          <li class="li2">
+            Our Website is regularly scanned for vulnerabilities and malware.
+          </li>
+          <li class="li2">
+            Personal data is stored behind secure networks, accessible only by
+            authorized staff.
+          </li>
+          <li class="li2">
+            Sensitive data (e.g., payment info) is encrypted using SSL (Secure
+            Socket Layer) technology.
+          </li>
+          <li class="li2">
+            All payments are processed securely through third-party payment
+            gateways.
+          </li>
+          <li class="li2">We do not store card details on our servers.</li>
+        </ul>
+        <h3 class="title">Cookies</h3>
+        <p class="para">Yes, we use cookies to:</p>
+        <ul class="ul2">
+          <li class="li2">Remember items in your shopping cart</li>
+          <li class="li2">Save your preferences for future visits</li>
+          <li class="li2">Analyze site traffic and interactions</li>
+        </ul>
+        <p class="para">
+          You can disable cookies via your browser settings, but some features
+          may not work properly. You will still be able to place orders.
+        </p>
+
+        <h3 class="title">Third-Party Disclosure</h3>
+        <ul class="ul2">
+          <li class="li2">
+            We do not sell, trade, or share your personal information with
+            outside parties.
+          </li>
+          <li class="li2">
+            We do not host third-party products/services on our Website.
+          </li>
+        </ul>
+
+        <h3 class="title">Emails and Marketing</h3>
+        <p class="para">We may use your email to:</p>
+        <ul class="ul2">
+          <li class="li2">Send order updates and information</li>
+          <li class="li2">Respond to inquiries</li>
+          <li class="li2">Share promotions and product updates</li>
+        </ul>
+        <p class="para">
+          You can unsubscribe anytime by clicking the link at the bottom of our
+          emails or by writing to us at
+          <a href="mailto:care@thedesserthouse.com">care@thedesserthouse.com</a
+          >.
+        </p>
+
+        <p class="para">If you have any questions about this Privacy Policy:</p>
+
+        <div class="contact-info">
+          <p class="para"><strong>The Dessert House</strong></p>
+          <p class="para">No. 123, Karaikudi, Tamil Nadu, India</p>
+          <p class="para">+91-9876543210</p>
+          <p class="para">
+            <a href="mailto:care@thedesserthouse.com"
+              >care@thedesserthouse.com</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <br /><br /><br /><br />
+    <!-- Footer -->
+    <footer>
+      <div class="wave"></div>
+      <div class="quick-links-header">
+        <p>Quick links</p>
+      </div>
+
+      <div class="footer-content-wrapper">
+        <!-- Logo Section -->
+        <div class="footer-section logo-section">
+          <img src="img8/Group 8.png" alt="The Dessert House Logo" />
+          <h3>The Dessert House</h3>
+        </div>
+
+        <!-- Links Section 1 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="all.html">Desserts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Section 2 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms and Conditions</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section contact-section">
+          <div class="contact-item">
+            <i class="fa fa-phone"></i>
+            <!-- Placeholder for phone icon -->
+            <span>+91 987 654 3210</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-envelope"></i>
+            <!-- Placeholder for email icon -->
+            <span>Contact@thedesserthouse.in</span>
+          </div>
+          <div class="social-icons">
+            <!-- Placeholders for YouTube, Facebook, Instagram icons -->
+            <i style="color: red" class="fa fa-youtube-play"></i>
+            <i style="color: blue" class="fa fa-facebook"></i>
+            <i style="color: purple" class="fa fa-instagram"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Testimonal js -->
+    <script>
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const testimonials = document.querySelectorAll(".changing-text");
+        let currentIndex = 0;
+        const intervalTime = 4000;
+
+        function showNextTestimonial() {
+          testimonials[currentIndex].classList.remove("is-visible");
+
+          currentIndex = (currentIndex + 1) % testimonials.length;
+
+          testimonials[currentIndex].classList.add("is-visible");
+        }
+
+        testimonials[currentIndex].classList.add("is-visible");
+
+        setInterval(showNextTestimonial, intervalTime);
+      });
+    </script>
+
+    <!-- dropdown list -->
+    <script>
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      window.onclick = function (event) {
+        if (!event.target.matches(".dropbtn")) {
+          var dropdowns = document.getElementsByClassName("dropdown-content");
+          var i;
+          for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains("show")) {
+              openDropdown.classList.remove("show");
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Search icon -->
+    <script>
+      document
+        .getElementById("search-icons")
+        .addEventListener("click", display01);
+
+      function display01() {
+        var cakesBox = document.getElementById("cakes");
+        // Toggle the 'is-visible' class to show or hide the box
+        cakesBox.classList.toggle("is-visible");
+      }
+    </script>
+    <!-- login/signup button -->
+    <script>
+      const loginPopup = document.getElementById("loginPopup");
+      const loginButton = document.getElementById("loginButton");
+      const closeButton = document.getElementById("closeButton");
+
+      const mobileInput = document.getElementById("mobileInput");
+      const emailInput = document.getElementById("emailInput");
+      const toggleLink = document.getElementById("toggleInputMode");
+
+      loginButton.addEventListener("click", function () {
+        loginPopup.style.display = "flex";
+      });
+
+      closeButton.addEventListener("click", function () {
+        loginPopup.style.display = "none";
+      });
+
+      toggleLink.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        if (mobileInput.style.display === "none") {
+          mobileInput.style.display = "block";
+          emailInput.style.display = "none";
+          toggleLink.textContent = "With Email";
+          mobileInput.focus();
+        } else {
+          mobileInput.style.display = "none";
+          emailInput.style.display = "block";
+          toggleLink.textContent = "With Mobile";
+          emailInput.focus();
+        }
+      });
+      window.addEventListener("click", function (event) {
+        if (event.target === loginPopup) {
+          loginPopup.style.display = "none";
+        }
+      });
+    </script>
+    <!-- popup Submit -->
+    <script>
+      // Get the elements for the popup
+      const popup1 = document.querySelector(".popup-overlay1");
+      const closeButton1 = document.getElementById("closePopup1");
+      const submitButton = document.querySelector(".submit-btn");
+
+      function showPopup1() {
+        popup1.style.display = "flex";
+      }
+
+      function hidePopup1() {
+        popup1.style.display = "none";
+      }
+
+      submitButton.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        showPopup1();
+      });
+
+      closeButton1.addEventListener("click", hidePopup1);
+    </script>
+  </body>
+</html>

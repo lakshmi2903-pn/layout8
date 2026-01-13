@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <header class="header01">
+      <figure class="logo">
+        <img src="img8/Group 8.png" width="100" />
+        <figcaption class="logo-caption">The Desert House</figcaption>
+      </figure>
+      <nav class="nav01">
+        <ul class="ul01">
+          <li><a href="about.html">About Us</a></li>
+          <div class="dropdown">
+            <li>
+              <a
+                href="javascript:void(0);"
+                class="dropbtn"
+                onclick="myFunction()"
+                >Dessert</a
+              >
+            </li>
+            <div class="dropdown-content" id="myDropdown">
+              <a href="all.html">All Desserts</a>
+              <a href="pastry.html">Pastry</a>
+              <a href="brownie.html">Brownie</a>
+              <a href="tart.html">Tart</a>
+              <a href="tea.html">Tea Cake</a>
+              <a href="cup.html">Cup Cake</a>
+              <a href="jar.html">Jar Cake</a>
+              <a href="combo.html">Combos</a>
+            </div>
+          </div>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-wrapper">
+        <input type="search" placeholder="Search..." />
+        <i class="fa fa-search" id="search-icons"></i>
+        <div class="cakes" id="cakes">
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="pastry.html"
+            >Pastries</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="brownie.html"
+            >Brownie</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tart.html"
+            >Tart</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tea.html"
+            >Tea Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="cup.html"
+            >Cup Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="jar.html"
+            >Jar Cake</a
+          >
+        </div>
+      </div>
+
+      <button type="button" class="log" id="loginButton">
+        Log in / Sign Up
+      </button>
+      <!-- The Popup Modal (hidden by default) -->
+      <div id="loginPopup" class="popup-overlay" style="z-index: 1">
+        <div class="popup-content">
+          <!-- Close button -->
+          <span class="close-btn" id="closeButton">&times;</span>
+
+          <h2>Login / Sign Up</h2>
+          <form>
+            <!-- Mobile Input (visible by default) -->
+            <input
+              type="tel"
+              id="mobileInput"
+              placeholder="Enter Mobile Number"
+              required
+            />
+
+            <!-- Email Input (hidden by default) -->
+            <input
+              type="email"
+              id="emailInput"
+              placeholder="Enter Email ID"
+              required
+              style="display: none"
+            />
+
+            <!-- Toggle Link -->
+            <a href="#" id="toggleInputMode">With Email</a>
+
+            <button type="submit" class="get-otp-btn">Get OTP &rarr;</button>
+          </form>
+          <p class="terms-text">
+            By continuing I agree to The Dessert House's Terms and Conditions
+            and Privacy Policy.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <div class="contact-container">
+      <h1 class="page-title">Contact</h1>
+      <p class="subtitle">
+        We would love to hear from you. Share your thoughts and queries with us!
+      </p>
+
+      <div class="content-wrapper">
+        <!-- Left Side: Form -->
+        <div class="form-section">
+          <form>
+            <div class="form-grid">
+              <div class="input-group">
+                <label for="name">Name *</label>
+                <input type="text" id="name" required />
+              </div>
+              <div class="input-group">
+                <label for="mobile">Mobile No *</label>
+                <input type="tel" id="mobile" required />
+              </div>
+              <div class="input-group">
+                <label for="email">Email ID *</label>
+                <input type="email" id="email" required />
+              </div>
+              <div class="input-group">
+                <label for="city">City *</label>
+                <input type="text" id="city" required />
+              </div>
+            </div>
+            <div class="full-width-group">
+              <label for="subject">Subject *</label>
+              <input type="text" id="subject" required />
+            </div>
+            <div class="full-width-group">
+              <label for="message">Message *</label>
+              <textarea id="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn" id="confirmationPopup">
+              Submit
+            </button>
+          </form>
+        </div>
+
+        <!-- Right Side: Map & Address Details -->
+        <div class="details-section">
+          <div class="map-placeholder">
+            <img src="img8/loc.jpg" width="100%" />
+          </div>
+          <div class="address-details">
+            <h2 class="company-name">The Dessert House</h2>
+
+            <h3 class="section-title">Registered Address:</h3>
+            <p class="section-text">No. 123, Karaikudi, Tamil Nadu, India.</p>
+
+            <h3 class="section-title">Branches:</h3>
+            <p class="section-text">
+              Sivagangai, Pudukottai, Madurai, Tiruchirapalli, Thanjavur,
+              Thirunelveli, Vilupuram, Chennai, Coimbatore.
+            </p>
+
+            <h3 class="section-title">Contact Details:</h3>
+            <p class="section-text">+91-987 654 3210</p>
+            <p class="section-text email-address">contact@thedesserthouse.in</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- The Pop-up Modal Overlay -->
+    <div class="popup-overlay1">
+      <div class="popup-content1">
+        <h2>Thanks for your Approach</h2>
+        <p>
+          Your Request has been submitted successfully. Our Team Will be contact
+          you soon.
+        </p>
+        <button id="closePopup1" class="close-btn1">Close</button>
+      </div>
+    </div>
+    <br /><br /><br /><br />
+    <!-- Footer -->
+    <footer>
+      <div class="wave"></div>
+      <div class="quick-links-header">
+        <p>Quick links</p>
+      </div>
+
+      <div class="footer-content-wrapper">
+        <!-- Logo Section -->
+        <div class="footer-section logo-section">
+          <img src="img8/Group 8.png" alt="The Dessert House Logo" />
+          <h3>The Dessert House</h3>
+        </div>
+
+        <!-- Links Section 1 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="all.html">Desserts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Section 2 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms and Conditions</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section contact-section">
+          <div class="contact-item">
+            <i class="fa fa-phone"></i>
+            <!-- Placeholder for phone icon -->
+            <span>+91 987 654 3210</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-envelope"></i>
+            <!-- Placeholder for email icon -->
+            <span>Contact@thedesserthouse.in</span>
+          </div>
+          <div class="social-icons">
+            <!-- Placeholders for YouTube, Facebook, Instagram icons -->
+            <i style="color: red" class="fa fa-youtube-play"></i>
+            <i style="color: blue" class="fa fa-facebook"></i>
+            <i style="color: purple" class="fa fa-instagram"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Testimonal js -->
+    <script>
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const testimonials = document.querySelectorAll(".changing-text");
+        let currentIndex = 0;
+        const intervalTime = 4000;
+
+        function showNextTestimonial() {
+          testimonials[currentIndex].classList.remove("is-visible");
+
+          currentIndex = (currentIndex + 1) % testimonials.length;
+
+          testimonials[currentIndex].classList.add("is-visible");
+        }
+
+        testimonials[currentIndex].classList.add("is-visible");
+
+        setInterval(showNextTestimonial, intervalTime);
+      });
+    </script>
+
+    <!-- dropdown list -->
+    <script>
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      window.onclick = function (event) {
+        if (!event.target.matches(".dropbtn")) {
+          var dropdowns = document.getElementsByClassName("dropdown-content");
+          var i;
+          for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains("show")) {
+              openDropdown.classList.remove("show");
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Search icon -->
+    <script>
+      document
+        .getElementById("search-icons")
+        .addEventListener("click", display01);
+
+      function display01() {
+        var cakesBox = document.getElementById("cakes");
+        // Toggle the 'is-visible' class to show or hide the box
+        cakesBox.classList.toggle("is-visible");
+      }
+    </script>
+    <!-- login/signup button -->
+    <script>
+      const loginPopup = document.getElementById("loginPopup");
+      const loginButton = document.getElementById("loginButton");
+      const closeButton = document.getElementById("closeButton");
+
+      const mobileInput = document.getElementById("mobileInput");
+      const emailInput = document.getElementById("emailInput");
+      const toggleLink = document.getElementById("toggleInputMode");
+
+      loginButton.addEventListener("click", function () {
+        loginPopup.style.display = "flex";
+      });
+
+      closeButton.addEventListener("click", function () {
+        loginPopup.style.display = "none";
+      });
+
+      toggleLink.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        if (mobileInput.style.display === "none") {
+          mobileInput.style.display = "block";
+          emailInput.style.display = "none";
+          toggleLink.textContent = "With Email";
+          mobileInput.focus();
+        } else {
+          mobileInput.style.display = "none";
+          emailInput.style.display = "block";
+          toggleLink.textContent = "With Mobile";
+          emailInput.focus();
+        }
+      });
+      window.addEventListener("click", function (event) {
+        if (event.target === loginPopup) {
+          loginPopup.style.display = "none";
+        }
+      });
+    </script>
+    <!-- popup Submit -->
+    <script>
+      // Get the elements for the popup
+      const popup1 = document.querySelector(".popup-overlay1");
+      const closeButton1 = document.getElementById("closePopup1");
+      const submitButton = document.querySelector(".submit-btn");
+
+      function showPopup1() {
+        popup1.style.display = "flex";
+      }
+
+      function hidePopup1() {
+        popup1.style.display = "none";
+      }
+
+      submitButton.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        showPopup1();
+      });
+
+      closeButton1.addEventListener("click", hidePopup1);
+    </script>
+  </body>
+</html>

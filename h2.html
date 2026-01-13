@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Ensure your box model is set correctly for easier layout */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      footer {
+        background-color: #ffe6e6; /* Light pink background */
+        position: relative;
+        padding-top: 100px; /* Space for the wave effect above the header */
+        padding-bottom: 20px;
+        font-family: sans-serif;
+        color: #710125;
+      }
+
+      /* The Wavy Top Border Effect using a pseudo-element */
+      footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 100px; /* Height of the wave visual area */
+        background-color: #f7d1d1; /* A lighter shade of pink for the wave background */
+        border-radius: 0 0 50% 50%; /* Creates the downward arc */
+        transform: translateY(
+          -50%
+        ); /* Adjust position to show the curve nicely */
+        z-index: 1;
+      }
+
+      .quick-links-header {
+        text-align: center;
+        margin-bottom: 50px;
+        position: relative; /* Brings it above the wave pseudo-element */
+        z-index: 2;
+      }
+
+      .quick-links-header p {
+        font-weight: bold;
+        color: #710125;
+        font-size: 18px;
+        text-decoration: underline;
+      }
+
+      .footer-content-wrapper {
+        display: flex;
+        justify-content: space-around; /* Distributes sections evenly */
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+        position: relative;
+        z-index: 2;
+      }
+
+      .footer-section {
+        padding: 20px;
+        /* Vertical red lines (dividers) using border-left */
+        border-left: 1px solid #ed1e1e;
+        flex-basis: 20%; /* Controls initial width */
+        min-width: 200px; /* Ensures they don't get too narrow */
+      }
+
+      /* Remove border from the first section */
+      .footer-section:first-child {
+        border-left: none;
+      }
+
+      .logo-section img {
+        max-width: 80px;
+        display: block;
+        margin: 0 auto 10px auto;
+      }
+
+      .logo-section h3 {
+        text-align: center;
+        font-size: 16px;
+        color: #710125;
+      }
+
+      .links-section ul {
+        list-style: none;
+      }
+
+      .links-section li a {
+        color: #710125;
+        text-decoration: none;
+        line-height: 2;
+        font-size: 14px;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      .contact-item i {
+        margin-right: 10px;
+        color: #ed1e1e; /* Red icon color */
+      }
+
+      .social-icons i {
+        margin-right: 15px;
+        font-size: 24px;
+        color: #ed1e1e;
+        cursor: pointer;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <footer>
+      <div class="quick-links-header">
+        <p>Quick links</p>
+      </div>
+
+      <div class="footer-content-wrapper">
+        <!-- Logo Section -->
+        <div class="footer-section logo-section">
+          <img src="img8/Component 2.png" alt="The Dessert House Logo" />
+          <h3>The Dessert House</h3>
+        </div>
+
+        <!-- Links Section 1 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#desserts">Desserts</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#blogs">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Section 2 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+            <li><a href="#terms">Terms and Conditions</a></li>
+            <li><a href="#refund">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section contact-section">
+          <div class="contact-item">
+            <i class="fas fa-phone-alt"></i>
+            <!-- Placeholder for phone icon -->
+            <span>+91 987 654 3210</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <!-- Placeholder for email icon -->
+            <span>Contact@thedesserthouse.in</span>
+          </div>
+          <div class="social-icons">
+            <!-- Placeholders for YouTube, Facebook, Instagram icons -->
+            <i class="fab fa-youtube"></i>
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

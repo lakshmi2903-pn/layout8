@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Testimonial Block with Wavy Border</title>
+    <style>
+      body {
+        background-color: #f7f7f7; /* Off-white background behind the main block */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        font-family: sans-serif;
+      }
+
+      .testimonial-block {
+        position: relative; /* Needed for positioning the border correctly */
+        width: 90%;
+        max-width: 600px;
+        background-color: #ffe6e6; /* Light pink background */
+        border-radius: 8px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        padding-bottom: 50px; /* Crucial: ensures content doesn't overlap the border area */
+      }
+
+      .content-wrapper {
+        padding: 40px 30px;
+        text-align: center;
+      }
+
+      h2 {
+        color: #ed1e1e;
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+
+      p {
+        color: #333;
+        font-size: 16px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+      }
+
+      span {
+        color: #666;
+        font-size: 14px;
+        font-style: italic;
+        display: block;
+      }
+
+      /* Your provided CSS for the wavy border, integrated into the block */
+      .wavy-border {
+        position: absolute; /* Positions the border exactly at the bottom of the testimonial block */
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 50px;
+        background-color: #ed1e1e; /* The red color in the image */
+        width: 100%;
+
+        /* The magic happens here */
+        --s: 20px; /* control the size of the wave/scallops */
+
+        /* Updated mask properties to place the wave at the bottom */
+        mask: radial-gradient(
+            calc(sqrt(2) * var(--s)) at 50% 100%,
+            /* Center circle at the bottom of the mask tile */ #000
+              calc(100% - 1px),
+            #0000
+          )
+          calc(50% - var(--s)) 0% / calc(var(--s) * 2) 100% repeat-x; /* Position the mask pattern at 0% vertical start */
+
+        -webkit-mask: radial-gradient(
+            calc(sqrt(2) * var(--s)) at 50% 100%,
+            /* Center circle at the bottom of the mask tile */ #000
+              calc(100% - 1px),
+            #0000
+          )
+          calc(50% - var(--s)) 0% / calc(var(--s) * 2) 100% repeat-x; /* Position the mask pattern at 0% vertical start */
+      }
+    </style>
+  </head>
+  <body>
+    <div class="testimonial-block">
+      <div class="content-wrapper">
+        <h2>Testimonials</h2>
+        <p>
+          The Dessert House is an outlet which will always top our priority
+          list. Scrumptious warm brownies that melt in your mouth leaving you a
+          heavenly sensation exactly what visiting The Dessert House feels like.
+        </p>
+        <span>Anmol Gaba, Chennai</span>
+      </div>
+      <!-- The wavy border div is placed inside the main block -->
+      <div class="wavy-border"></div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="about.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+  <body>
+    <header class="header01">
+      <figure class="logo">
+        <img src="img8/Group 8.png" width="100" />
+        <figcaption class="logo-caption">The Desert House</figcaption>
+      </figure>
+      <nav class="nav01">
+        <ul class="ul01">
+          <li><a href="about.html">About Us</a></li>
+          <div class="dropdown">
+            <li>
+              <a
+                href="javascript:void(0);"
+                class="dropbtn"
+                onclick="myFunction()"
+                >Dessert</a
+              >
+            </li>
+            <div class="dropdown-content" id="myDropdown">
+              <a href="all.html">All Desserts</a>
+              <a href="pastry.html">Pastry</a>
+              <a href="brownie.html">Brownie</a>
+              <a href="tart.html">Tart</a>
+              <a href="tea.html">Tea Cake</a>
+              <a href="cup.html">Cup Cake</a>
+              <a href="jar.html">Jar Cake</a>
+              <a href="combo.html">Combos</a>
+            </div>
+          </div>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="search-wrapper">
+        <input type="search" placeholder="Search..." />
+        <i class="fa fa-search" id="search-icons"></i>
+        <div class="cakes" id="cakes">
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="pastry.html"
+            >Pastries</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="brownie.html"
+            >Brownie</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tart.html"
+            >Tart</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="tea.html"
+            >Tea Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="cup.html"
+            >Cup Cake</a
+          >
+          <a
+            style="text-decoration: none; color: #710125"
+            class="items"
+            href="jar.html"
+            >Jar Cake</a
+          >
+        </div>
+      </div>
+
+      <button type="button" class="log" id="loginButton">
+        Log in / Sign Up
+      </button>
+      <!-- The Popup Modal (hidden by default) -->
+      <div id="loginPopup" class="popup-overlay" style="z-index: 1">
+        <div class="popup-content">
+          <!-- Close button -->
+          <span class="close-btn" id="closeButton">&times;</span>
+
+          <h2>Login / Sign Up</h2>
+          <form>
+            <!-- Mobile Input (visible by default) -->
+            <input
+              type="tel"
+              id="mobileInput"
+              placeholder="Enter Mobile Number"
+              required
+            />
+
+            <!-- Email Input (hidden by default) -->
+            <input
+              type="email"
+              id="emailInput"
+              placeholder="Enter Email ID"
+              required
+              style="display: none"
+            />
+
+            <!-- Toggle Link -->
+            <a href="#" id="toggleInputMode">With Email</a>
+
+            <button type="submit" class="get-otp-btn">Get OTP &rarr;</button>
+          </form>
+          <p class="terms-text">
+            By continuing I agree to The Dessert House's Terms and Conditions
+            and Privacy Policy.
+          </p>
+        </div>
+      </div>
+    </header>
+    <!-- about section -->
+    <h1
+      class="heading01"
+      style="color: #710125; text-align: center; margin: 30px"
+    >
+      About Us
+    </h1>
+    <h2 class="heading01">Food Of the Gods, Freshly Baked!</h2>
+    <p class="b-txt">
+      <strong>Since 2024</strong>, we've been serving our guests the best
+      quality treats, traditionally made and presented with care.
+    </p>
+    <section class="sec1">
+      <div class="left-content">
+        <div class="text01">
+          <h1 class="heading01">AUTHENTIC RECEIPES</h1>
+          <p class="para">
+            Our Prodcts are based on traditional home-style style receipes using
+            fresh ingredients
+          </p>
+        </div>
+        <div class="text01">
+          <h1 class="heading01">BAKED WITH LOVE</h1>
+          <p class="para">
+            Our Passion for baking is poured into every receipe, serving smiles
+            on a plate everyday
+          </p>
+        </div>
+      </div>
+      <div class="text03">
+        <img src="img8/home.jfif" width="600" class="home" />
+      </div>
+      <div class="left-content">
+        <div class="text01">
+          <h1 class="heading01">COMMIED QUALITY</h1>
+          <p class="para">
+            From Our ingredients to our kitchen operations and guest services,
+            we always priorities quality
+          </p>
+        </div>
+        <div class="text01">
+          <h1 class="heading01">HONESTLY PRICED</h1>
+          <p class="para">
+            We constantly strive to offer the best products at the right prices
+          </p>
+        </div>
+      </div>
+    </section>
+    <p class="description">
+      "The dessert house" would be a dedicated establishment for sweet foods and
+      indulgent range of offerings that include brownies, cakes, desserts,
+      chocolates, breads, and savouries.<br /><br />
+      From our humble beginnings in 2024, when the first The dessert house
+      pastry store opened its doors at the place of Karaikudi, Tamil Nadu,
+      India, we've grown to become a Pan-India chain of patisseries with stores
+      in over 10 cities.<br /><br />
+      Our mission is to spread happiness by serving smiles on a plate, and this
+      journey continues as we open The dessert house patisseries across the
+      country.
+    </p>
+
+    <section class="brand-belief">
+      <div class="one">
+        <div class="d1">
+          <p>We as a brand believe in the power of wishes.</p>
+          <h3>Remember the days when you believed anything was possible?</h3>
+          <p>
+            When dreams felt like they were within reach? We want to bring that
+            sense of wonder back to your life.
+          </p>
+          <p>
+            With every cake we create, we aim to spark joy and remind you that
+            dreams do come true.
+          </p>
+          <p>
+            At the heart of our journey is constant innovation. Our in-house R &
+            D centre helps us discover new flavours, reimagine classic desserts,
+            and craft experiences that delight with every bite.
+          </p>
+          <p>
+            This commitment to creativity and quality has not only won hearts
+            but also earned us industry recognition, including winning the
+            Swiggy Award for Best Dessert Brand a milestone that sweetly affirms
+            our mission.
+          </p>
+        </div>
+        <img src="img8/banner.jpg" width="100" />
+      </div>
+      <div class="wavy-border">
+        <div class="award-banner">
+          <p><strong>Swiggy Award for Best Dessert Brand</strong></p>
+        </div>
+      </div>
+    </section>
+    <div class="one">
+      <div class="info-des">
+        <img src="img8/hats1.png" style="margin: 10px" /><br />
+        <b class="b2">Founded in 2024</b>
+      </div>
+      <div class="info-des1">
+        <img src="img8/map.png" width="50" style="margin: 10px" /><br />
+        <b class="b2">10 cites</b>
+      </div>
+      <div class="info-des">
+        <img src="img8/gift.png" style="margin: 10px" /><br />
+        <b class="b2">20+ Unique Dessert</b>
+      </div>
+    </div>
+    <br /><br />
+
+    <br /><br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <!-- Footer -->
+    <footer>
+      <div class="wave"></div>
+      <div class="quick-links-header">
+        <p>Quick links</p>
+      </div>
+
+      <div class="footer-content-wrapper">
+        <!-- Logo Section -->
+        <div class="footer-section logo-section">
+          <img src="img8/Group 8.png" alt="The Dessert House Logo" />
+          <h3>The Dessert House</h3>
+        </div>
+
+        <!-- Links Section 1 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="all.html">Desserts</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="blogs.html">Blogs</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Section 2 -->
+        <div class="footer-section links-section">
+          <ul>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms and Conditions</a></li>
+            <li><a href="refund.html">Refund Policy</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Section -->
+        <div class="footer-section contact-section">
+          <div class="contact-item">
+            <i class="fa fa-phone"></i>
+            <!-- Placeholder for phone icon -->
+            <span>+91 987 654 3210</span>
+          </div>
+          <div class="contact-item">
+            <i class="fa fa-envelope"></i>
+            <!-- Placeholder for email icon -->
+            <span>Contact@thedesserthouse.in</span>
+          </div>
+          <div class="social-icons">
+            <!-- Placeholders for YouTube, Facebook, Instagram icons -->
+            <i style="color: red" class="fa fa-youtube-play"></i>
+            <i style="color: blue" class="fa fa-facebook"></i>
+            <i style="color: purple" class="fa fa-instagram"></i>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Testimonal js -->
+    <script>
+      document.addEventListener("DOMContentLoaded", (event) => {
+        const testimonials = document.querySelectorAll(".changing-text");
+        let currentIndex = 0;
+        const intervalTime = 4000;
+
+        function showNextTestimonial() {
+          testimonials[currentIndex].classList.remove("is-visible");
+
+          currentIndex = (currentIndex + 1) % testimonials.length;
+
+          testimonials[currentIndex].classList.add("is-visible");
+        }
+
+        testimonials[currentIndex].classList.add("is-visible");
+
+        setInterval(showNextTestimonial, intervalTime);
+      });
+    </script>
+
+    <!-- dropdown list -->
+    <script>
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+      }
+
+      window.onclick = function (event) {
+        if (!event.target.matches(".dropbtn")) {
+          var dropdowns = document.getElementsByClassName("dropdown-content");
+          var i;
+          for (i = 0; i < dropdowns.length; i++) {
+            var openDropdown = dropdowns[i];
+            if (openDropdown.classList.contains("show")) {
+              openDropdown.classList.remove("show");
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Search icon -->
+    <script>
+      document
+        .getElementById("search-icons")
+        .addEventListener("click", display01);
+
+      function display01() {
+        var cakesBox = document.getElementById("cakes");
+        // Toggle the 'is-visible' class to show or hide the box
+        cakesBox.classList.toggle("is-visible");
+      }
+    </script>
+    <!-- login/signup button -->
+    <script>
+      const loginPopup = document.getElementById("loginPopup");
+      const loginButton = document.getElementById("loginButton");
+      const closeButton = document.getElementById("closeButton");
+
+      const mobileInput = document.getElementById("mobileInput");
+      const emailInput = document.getElementById("emailInput");
+      const toggleLink = document.getElementById("toggleInputMode");
+
+      loginButton.addEventListener("click", function () {
+        loginPopup.style.display = "flex";
+      });
+
+      closeButton.addEventListener("click", function () {
+        loginPopup.style.display = "none";
+      });
+
+      toggleLink.addEventListener("click", function (event) {
+        event.preventDefault();
+
+        if (mobileInput.style.display === "none") {
+          mobileInput.style.display = "block";
+          emailInput.style.display = "none";
+          toggleLink.textContent = "With Email";
+          mobileInput.focus();
+        } else {
+          mobileInput.style.display = "none";
+          emailInput.style.display = "block";
+          toggleLink.textContent = "With Mobile";
+          emailInput.focus();
+        }
+      });
+      window.addEventListener("click", function (event) {
+        if (event.target === loginPopup) {
+          loginPopup.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>
